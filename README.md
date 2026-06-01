@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Justin
 
-I am an IB student and aspiring software engineer focused on building a rock-solid foundation in backend logic, data systems, and automated testing, with the ultimate goal of engineering AI systems.
+I am an IB student from the Philippines and aspiring software engineer focused on building a rock-solid foundation in backend logic, data systems, and automated testing, with the ultimate goal of engineering AI systems.
 
 ---
 
