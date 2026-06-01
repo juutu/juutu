@@ -9,7 +9,7 @@ I am an IB student from the Philippines and aspiring software engineer focused o
 * **Languages:** Python (Core Logic/AI) 🐍 
 * **Testing & QA:** Pytest (Unit Testing & Boundary Validation) 🧪
 * **Future Horizons:** JavaScript/TypeScript (Web UI Deployment) 🌐 | C++ (High-Performance AI Engines) ⚡ | SQL (Database Architecture) 🗄️
-* **AI & Data Science Target:** NumPy | Pandas | PyTorch 🤖
+* **AI & Data Science Target:** NumPy | Pandas | PyTorch 🤖 | Scikit-Learn
 
 ---
 
