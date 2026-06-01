@@ -1,4 +1,4 @@
-# 👋 Hey there, I'm [Your Name/Username]!
+# 👋 Hey there, I'm Justin!
 
 I'm an IB student on a mission to transition from writing basic helper scripts to building production-grade software. My ultimate goal is to dive into the world of AI engineering—designing, training, and deploying intelligent systems. 
 
